@@ -1,12 +1,40 @@
-👨‍💻 Desenvolvedor Full Stack | Engenharia de Software
+# 👋 Olá, eu sou Kayque Pimentel!
 
-Olá! Eu sou Kayque Silva Pimentel, sou estudante de Engenharia de Software na UNICID e participante do PROPROFISSÃO, programa de formação em Desenvolvimento de Software Full Stack, uma experiência que vem ampliando minha visão sobre tecnologia e desenvolvimento de software no mercado de trabalho.
+**Desenvolvedor Full Stack | Python | Estudante de Engenharia de Software**
 
-Também tenho interesse em inteligência artificial, automação e análise de dados, áreas que exploro por meio de estudos e projetos práticos.
+Sou estudante de Engenharia de Software na UNICID e formado em Desenvolvimento Full Stack pelo ProProfissão do Instituto PROA, onde recebi o reconhecimento de **Aluno Destaque**.
 
-Minha trajetória no PROA e na faculdade tem contribuído para meu desenvolvimento técnico e pessoal, fortalecendo habilidades como comunicação, colaboração e resolução de problemas.
+Desenvolvo aplicações web com foco em desenvolvimento backend, integração de APIs, bancos de dados relacionais e construção de soluções para problemas reais.
 
-Meu objetivo é conquistar uma oportunidade de estágio em desenvolvimento de software, com interesse em aplicações full stack e desenvolvimento backend, para aprender com profissionais experientes, contribuir com projetos reais e evoluir como engenheiro de software.
+Também exploro inteligência artificial, visão computacional e automação, buscando integrar essas tecnologias ao desenvolvimento de software.
+
+## 🚀 Tecnologias e ferramentas
+
+- **Backend:** Python, Django, Django REST Framework, Flask e FastAPI.
+- **Frontend:** JavaScript, React, HTML5 e CSS3.
+- **Mobile:** React Native e Expo.
+- **Banco de dados:** PostgreSQL, MySQL e SQLite.
+- **Inteligência Artificial:** YOLO, OpenCV, ONNX Runtime e Agno.
+- **Ferramentas:** Git, GitHub, Docker, Figma e Postman.
+
+## 💻 Projetos em destaque
+
+**Reali** — Sistema inteligente de gestão alimentar escolar que utiliza visão computacional para auxiliar no planejamento da merenda e na redução do desperdício alimentar.
+
+**Finly** — Plataforma de gestão financeira pessoal para acompanhamento de receitas, despesas, categorias e indicadores financeiros.
+
+**Legado ProProfissão** — Plataforma dedicada à preservação e divulgação dos projetos desenvolvidos pelos alunos do ProProfissão.
+
+## 🎯 Objetivos profissionais
+
+Busco minha primeira oportunidade profissional em tecnologia, especialmente nas áreas de desenvolvimento backend, full stack, inteligência artificial e automação.
+
+Meu objetivo é construir soluções eficientes, escaláveis e capazes de gerar impacto real.
+
+## 📫 Conecte-se comigo
+
+- [LinkedIn](https://www.linkedin.com/in/kayque-pimentel/)
+- [Portfólio](https://kayque-pimentel-dev.vercel.app/)
 
 ### Minhas Habilidades 🛠️
 ## 🛠️ Tecnologias
